@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8"><title>มันอยู่ชั้นไหน — แนะนำเกม</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#07090c;color:#e9e3d8;font-family:system-ui,"Noto Sans Thai","Sarabun",sans-serif;line-height:1.55}
+html,body{height:100%}.w{max-width:980px;height:100vh;margin:0 auto;padding:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:30px;align-items:center}
+@media(max-width:760px){img{height:42vh;width:auto;margin:0 auto}h1{font-size:1.7rem}li{font-size:.85rem}.hook{font-size:.95rem}.w{grid-template-columns:1fr;height:auto;gap:16px}}
+img{height:calc(100vh - 36px);max-width:100%;width:auto;aspect-ratio:2/3;object-fit:cover;display:block;border-radius:6px;box-shadow:0 20px 60px #000,0 0 0 1px #2a2d33}
+h1{font-size:2.2rem;line-height:1.15;margin:0 0 4px;letter-spacing:.02em}
+.en{color:#b9b0a3;letter-spacing:.3em;font-size:.8rem;margin-bottom:18px}
+.tag{display:inline-block;border:1px solid #c8261b;color:#ef5a4c;padding:2px 10px;border-radius:3px;font-size:.8rem;margin:0 6px 6px 0}
+.hook{font-size:1.1rem;border-left:4px solid #c8261b;padding:4px 0 4px 14px;margin:12px 0}
+ul{padding-left:20px;margin:8px 0}li{margin:4px 0;font-size:.95rem}p{margin:8px 0}
+.btn{display:inline-block;background:#c8261b;color:#fff;border:0;border-radius:4px;padding:11px 20px;font-size:1rem;cursor:pointer;text-decoration:none;margin:6px 8px 0 0}
+.btn.g{background:#22262c}
+.box{background:#101419;border:1px solid #23272e;border-radius:6px;padding:14px 16px;margin-top:22px;white-space:pre-wrap;font-size:.95rem}
+small{color:#8d867b}
+</style></head><body><div class="w">
+<div><img src="cover.jpg" alt="ปกเกม มันอยู่ชั้นไหน"></div>
+<div>
+<h1>มันอยู่ชั้นไหน</h1><div class="en">WHICH FLOOR IS IT ON?</div>
+<span class="tag">สยองขวัญ</span><span class="tag">สืบสวน</span><span class="tag">เอาตัวรอด</span><span class="tag">เล่นเป็นภาษาไทย</span>
+<p class="hook">เพื่อนเก้าคน หอพักเก่าสองตึก พายุ น้ำขึ้นทีละชั้น และบางอย่างที่เคาะประตูตอนดึก</p>
+<ul>
+<li><b>ทุกการตัดสินใจมีราคา</b> — เลือกผิดแค่ครั้งเดียว เพื่อนอาจไม่ได้กลับออกมา และตัวละครทุกคนตายได้</li>
+<li><b>เล่นจริงทุกฉาก</b> — ซ่อนตัว หลบหนี สู้กลับ ตัดสินใจแข่งกับเวลา ไม่ใช่แค่อ่านเนื้อเรื่อง</li>
+<li><b>ไล่หาความจริง</b> — เก็บหลักฐาน อ่านแชตกลุ่ม ปะติดปะต่อว่าเกิดอะไรขึ้นในตึกนี้</li>
+<li><b>จบได้หลายแบบ</b> — เล่นซ้ำแล้วเรื่องเปลี่ยนตามที่คุณเลือก</li>
+</ul>
+<p><b>คำเตือน:</b> มีฉากเลือดและความรุนแรง อย่าเล่นคนเดียวตอนดึกถ้าขวัญอ่อน 😈</p>
+<div class="hook" style="font-size:1rem;margin:10px 0">“ลองเล่นดูแล้วบอกกูหน่อย ว่าคุณรอดกี่คน”</div>
+<a class="btn" href="game.html" >▶ เล่นเกม</a>
+<button class="btn g" id="cp">คัดลอกข้อความแนะนำ</button>
+<div class="box" id="tx" style="position:absolute;left:-9999px">🎮 มันอยู่ชั้นไหน — เกมสยองขวัญสืบสวนภาษาไทย
+
+เพื่อนเก้าคน หอพักเก่า พายุ และน้ำที่ขึ้นทีละชั้น
+มีบางอย่างในตึกนี้ที่ไม่ควรอยู่ตรงนั้น
+
+✔ ทุกตัวละครตายได้ ทุกทางเลือกมีราคา
+✔ มีให้เล่นจริง ทั้งซ่อนตัว หลบหนี สู้กลับ ตัดสินใจจับเวลา
+✔ ไล่เก็บหลักฐานเพื่อหาความจริง
+✔ จบได้หลายแบบ
+
+ลองเล่นแล้วมาบอกกันว่ารอดกี่คน 👀</div>
+</div></div>
+<script>
+document.getElementById('cp').onclick=async e=>{const b=e.target,t=document.getElementById('tx').innerText;try{await navigator.clipboard.writeText(t);b.textContent='คัดลอกแล้ว ✓'}catch(x){const r=document.createRange();r.selectNodeContents(document.getElementById('tx'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='เลือกข้อความแล้ว กด Ctrl+C'}};
+</script></body></html>
